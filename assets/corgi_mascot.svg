@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Left Ear -->
+  <path d="M22 58 L14 14 Q13 8 20 11 L52 34 Z" fill="#F4B183" stroke="#2B2433" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 50 L20 20 L44 36 Z" fill="#F6B8C6"/>
+  <!-- Right Ear -->
+  <path d="M106 58 L114 14 Q115 8 108 11 L76 34 Z" fill="#F4B183" stroke="#2B2433" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M104 50 L108 20 L84 36 Z" fill="#F6B8C6"/>
+  <!-- Head Base -->
+  <path d="M22 66 C22 40, 42 30, 64 30 C86 30, 106 40, 106 66 C106 94, 88 112, 64 112 C40 112, 22 94, 22 66 Z" fill="#F4B183" stroke="#2B2433" stroke-width="3"/>
+  <!-- Cream Blaze & Muzzle -->
+  <path d="M64 32 C60 44, 58 56, 54 66 C40 70, 26 78, 28 92 C34 106, 48 111, 64 111 C80 111, 94 106, 100 92 C102 78, 88 70, 74 66 C70 56, 68 44, 64 32 Z" fill="#FFF3E2"/>
+  <!-- Pastel Blush Cheeks -->
+  <ellipse cx="38" cy="82" rx="7" ry="4.5" fill="#F6B8C6" opacity="0.7"/>
+  <ellipse cx="90" cy="82" rx="7" ry="4.5" fill="#F6B8C6" opacity="0.7"/>
+  <!-- Eyes -->
+  <circle cx="45" cy="64" r="6" fill="#2B2433"/>
+  <circle cx="43.2" cy="62" r="2" fill="#FFF3E2"/>
+  <circle cx="83" cy="64" r="6" fill="#2B2433"/>
+  <circle cx="81.2" cy="62" r="2" fill="#FFF3E2"/>
+  <!-- Nose -->
+  <path d="M56 77 Q64 73 72 77 Q71 84 64 86 Q57 84 56 77 Z" fill="#2B2433"/>
+  <!-- Smile & Tongue -->
+  <path d="M54 91 Q59 96 64 90 Q69 96 74 91" fill="none" stroke="#2B2433" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M59 94 C59 102, 69 102, 69 94 Z" fill="#F6B8C6" stroke="#2B2433" stroke-width="2.2"/>
+</svg>

@@ -1,0 +1,29 @@
+[package]
+name = "mqttcorgi"
+version = "0.1.0"
+edition = "2021"
+authors = ["M3rc1G4bs"]
+description = "MQTCorgi - Standalone pure-Rust MQTT client with lossless topic recording and high-precision replay"
+
+[[bin]]
+name = "mqttcorgi"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts"] }
+egui = "0.31"
+egui_extras = { version = "0.31", features = ["svg"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+rumqttc = { version = "0.24", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+directories = "5"
+keyring = { version = "3", features = ["windows-native"] }
+rfd = "0.15"
+uuid = { version = "1", features = ["v4", "serde"] }
+thiserror = "2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Media"] }
